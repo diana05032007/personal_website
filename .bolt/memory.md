@@ -35,12 +35,15 @@
 - JavaScript is clearly commented so the student can explain every function; no unused packages or code.
 - README covers purpose, structure, local run, static deploy, license. AGENTS documents scope, conventions, commands, acceptance criteria (language switch across all sections, responsive at 360px, no external secrets, no lorem ipsum).
 - Three translation JSON files validated for syntax and full key parity.
-- Skills content replaced (school subjects → university-level cards) with exact user-supplied wording in kk/ru/en; UTF-8 integrity of Kazakh letters (Ә, Ғ, Қ, Ң, Ө, Ұ, Ү, Һ, І) explicitly required and verified.
-- Skills skill-card texts may live in `js/app.js` rather than only in i18n JSON (i18n string location appears split; verify exact source per edit).
+- Skills cards use exact user-supplied wording in en/ru/kk (verified character-for-character); UTF-8 integrity of Kazakh letters (Ә, Ғ, Қ, Ң, Ө, Ұ, Ү, Һ, І) explicitly required and verified. Skill-card strings live in the i18n JSONs (previous ambiguity resolved).
+- Skills scope guardrail: do not touch `js/app.js` logic, styles, navigation, theme toggle, language switcher, or other sections when editing skills content.
+- Leftover "school activities" chips (debate club, НВП competitions) still exist in #skills below the cards; offered removal/rewording — user hasn't responded yet.
 
 ## Open questions & assumptions
 
 - Contact details remain placeholders (`your.email@example.com`, Telegram link) until user supplies real values.
-- Kazakh wording is a starting draft pending user proofread (including the new skill cards).
+- Kazakh wording is a starting draft pending user proofread (including skill cards).
 - No image assets currently in `assets/`; assume user will add any photos/logos later.
-- Exact location of skill-card strings (JSON vs `js/app.js`) not fully confirmed — reconcile memory with actual files next turn.
+- A #gallery section was referenced in the user's constraint list but does not appear in the seven known sections — clarify whether it exists or is planned.
+- Pending user decision: remove or reword the school-activities chips in #skills to match the university-level framing.
+- Live KZ/RU/EN switching couldn't be run in preview; user should verify no console/network errors.
